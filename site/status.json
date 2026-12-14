@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T17:10:59.430Z",
+  "checkedAt": "2026-12-14T17:15:47.265Z",
   "services": [
     {
       "id": "website",
@@ -28,8 +28,8 @@
     {
       "id": "email",
       "name": "Business email",
-      "state": "degraded",
-      "detail": "Mail server accepts IMAP and SMTP connections and greets correctly; delivery of an individual message is not tested. IMAP did not answer correctly; checked twice."
+      "state": "operational",
+      "detail": "Mail server accepts IMAP and SMTP connections and greets correctly; delivery of an individual message is not tested."
     },
     {
       "id": "fastbot",
