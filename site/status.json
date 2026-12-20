@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T15:02:28.211Z",
+  "checkedAt": "2026-12-20T15:07:09.144Z",
   "services": [
     {
       "id": "website",
@@ -22,8 +22,8 @@
     {
       "id": "billing",
       "name": "Domains & billing",
-      "state": "degraded",
-      "detail": "Price list, card payments (Stripe and Paddle) and the domain registrar each answer a read-only question; no payment or registration is made. Initial check failed; retry succeeded."
+      "state": "operational",
+      "detail": "Price list, card payments (Stripe and Paddle) and the domain registrar each answer a read-only question; no payment or registration is made. Every part answered."
     },
     {
       "id": "email",
@@ -46,8 +46,8 @@
     {
       "id": "webmail",
       "name": "GetInbox web access",
-      "state": "degraded",
-      "detail": "Webmail front door content; not mailbox or SMTP delivery. Initial check failed; retry succeeded."
+      "state": "operational",
+      "detail": "Webmail front door content; not mailbox or SMTP delivery. HTTP 200 and expected content confirmed."
     }
   ],
   "incidents": [],
