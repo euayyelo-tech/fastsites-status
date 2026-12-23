@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T20:57:44.435Z",
+  "checkedAt": "2026-12-23T21:03:14.317Z",
   "services": [
     {
       "id": "website",
@@ -53,7 +53,7 @@
   "incidents": [
     {
       "title": "GetInbox web access independent check failed",
-      "date": "2026-12-23T20:57:44.435Z",
+      "date": "2026-12-23T21:03:14.317Z",
       "state": "investigating",
       "body": "The independent check failed twice. This indicates a monitored delivery problem, but does not by itself confirm that every customer function is unavailable."
     }
